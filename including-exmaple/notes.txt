@@ -1,0 +1,3 @@
+hindi na ito uulitin ng PHP kapag gumamit ka ng require_once or include_once.
+example:
+“Tinawag ko na siya kanina, so hindi ko na siya tatawagin ulit.”g
